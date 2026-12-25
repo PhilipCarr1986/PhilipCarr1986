@@ -1,16 +1,15 @@
-## Hi there 👋
+# Good evening, I'm PhilipCarr1986 🔧
 
-<!--
-**PhilipCarr1986/PhilipCarr1986** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer · Malay, Estonian & a bit of Korean
 
-Here are some ideas to get you started:
+> Hey! Simplifying complicated things. Mostly Haskell. Enjoys vinyl records. 🔐
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Native Latvian, learning Turkish
+- 🎯 Interested in testing and performance
+- 💬 Ask me about developer tooling
+- 📍 Based in Vancouver, BC, Canada
+- testing
+- performance
+- CSS
+- 🧪 Exploring CLI design
+- 🔨 Building a side project that keeps growing
